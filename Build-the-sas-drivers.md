@@ -1,4 +1,5 @@
 
+### 1. Clone this repository
 
 ```shell
 cd ~/Downloads
@@ -6,7 +7,20 @@ git clone https://github.com/Adorno-Lab/rap2025_wholebodycontrol
 cd rap2025_wholebodycontrol
 ```
 
+### 2. Build the Docker image
+
 ```shell
 sh build_sas_rd_unitree_b1z1_docker.sh 77
+```
+
+### 3. Save the Docker image
+
+```shell
+```
+
+### 4. Send the image to the B1 onboard computer
+
+```shell
+scp -r ~/Downloads/rap2025_wholebodycontrol/sas_robot_driver_unitree_b1z1.tar.gz unitree@192.168.123.220:/home/unitree/
 ```
 
