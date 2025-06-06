@@ -42,6 +42,6 @@ ssh unitree@192.168.123.220
 ### 6. Set the Docker image
 
 ```shell
-docker load --input sas_robot_driver_unitree_b1z1.tar.gz.tar
+docker load --input sas_robot_driver_unitree_b1z1.tar.gz
 ```
 
