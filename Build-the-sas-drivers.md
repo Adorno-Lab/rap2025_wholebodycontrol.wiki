@@ -9,6 +9,10 @@ cd rap2025_wholebodycontrol
 
 ### 2. Build the Docker image
 
+> [!IMPORTANT]
+> The argument of the following command sets the ROS_DOMAIN_ID
+
+
 ```shell
 sh build_sas_rd_unitree_b1z1_docker.sh 77
 ```
