@@ -16,6 +16,7 @@ sh build_sas_rd_unitree_b1z1_docker.sh 77
 ### 3. Save the Docker image
 
 ```shell
+ docker save -o sas_robot_driver_unitree_b1z1.tar.gz sas_robot_driver_unitree_b1z1:latest
 ```
 
 ### 4. Send the image to the B1 onboard computer
