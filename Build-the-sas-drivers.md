@@ -52,7 +52,7 @@ docker load --input sas_robot_driver_unitree_b1z1.tar.gz
 touch start_sas_robot_driver_unitree_b1z1.sh
 vim start_sas_robot_driver_unitree_b1z1.sh
 ```
-
+Put the following lines in the `start_sas_robot_driver_unitree_b1z1.sh` file. To do so, first enable the INSERT mode (type `i`). Paste the lines. Type `esc` and type `:qw`.
 ```
 #!/bin/bash
 docker run -it --name="sas_robot_driver_unitree_b1z1" --rm --privileged --network=host sas_robot_driver_unitree_b1z1 /bin/bash
