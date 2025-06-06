@@ -50,6 +50,7 @@ docker load --input sas_robot_driver_unitree_b1z1.tar.gz
 
 ```
 touch start_sas_robot_driver_unitree_b1z1.sh
+vim start_sas_robot_driver_unitree_b1z1.sh
 ```
 
 ```
