@@ -57,3 +57,33 @@ Put the following lines in the `start_sas_robot_driver_unitree_b1z1.sh` file. To
 #!/bin/bash
 docker run -it --name="sas_robot_driver_unitree_b1z1" --rm --privileged --network=host sas_robot_driver_unitree_b1z1 /bin/bash
 ```
+
+### 8. Run the container
+
+```shell
+sh start_sas_robot_driver_unitree_b1z1.sh
+```
+
+### 9. Build and commit
+
+```shell
+buildros2
+```
+
+On another terminal, 
+```shell
+ssh unitree@192.168.123.220
+```
+Commit the changes
+```shell
+docker commit sas_robot_driver_unitree_b1z1 sas_robot_driver_unitree_b1z1:compiled
+```
+
+By typing docker images, you can check the names of the images
+
+```shell
+nitree@unitree:~$ docker images
+REPOSITORY                      TAG                         IMAGE ID       CREATED         SIZE
+sas_robot_driver_unitree_b1z1   compiled                    688aed72c691   4 seconds ago   4.91GB
+sas_robot_driver_unitree_b1z1   latest                      a815f2f0916e   9 hours ago     4.71GB
+```
