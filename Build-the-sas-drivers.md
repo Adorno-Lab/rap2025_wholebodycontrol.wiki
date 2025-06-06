@@ -86,3 +86,9 @@ unitree@unitree:~$ docker images
 REPOSITORY                      TAG                         IMAGE ID       CREATED         SIZE
 sas_robot_driver_unitree_b1z1   latest                      1f1b308b4822   4 seconds ago   4.91GB
 ```
+
+### 10. Launch the drivers
+
+```shell
+launch_ROS2_drivers
+```
