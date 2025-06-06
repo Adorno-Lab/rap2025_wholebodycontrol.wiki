@@ -31,6 +31,6 @@ sh build_sas_rd_unitree_b1z1_docker.sh 77
 ### 4. Send the image to the B1 onboard computer
 
 ```shell
-scp -r ~/Downloads/rap2025_wholebodycontrol/sas_robot_driver_unitree_b1z1.tar.gz unitree@192.168.123.220:/home/unitree/
+scp -r sas_robot_driver_unitree_b1z1.tar.gz unitree@192.168.123.220:/home/unitree/
 ```
 
