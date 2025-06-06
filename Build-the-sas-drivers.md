@@ -82,8 +82,7 @@ docker commit sas_robot_driver_unitree_b1z1 sas_robot_driver_unitree_b1z1:latest
 By typing docker images, you can check the names of the images
 
 ```shell
-nitree@unitree:~$ docker images
+unitree@unitree:~$ docker images
 REPOSITORY                      TAG                         IMAGE ID       CREATED         SIZE
-sas_robot_driver_unitree_b1z1   compiled                    688aed72c691   4 seconds ago   4.91GB
-sas_robot_driver_unitree_b1z1   latest                      a815f2f0916e   9 hours ago     4.71GB
+sas_robot_driver_unitree_b1z1   latest                      1f1b308b4822   4 seconds ago   4.91GB
 ```
