@@ -58,17 +58,17 @@ Put the following lines in the `start_sas_robot_driver_unitree_b1z1.sh` file. To
 docker run -it --name="sas_robot_driver_unitree_b1z1" --rm --privileged --network=host sas_robot_driver_unitree_b1z1 /bin/bash
 ```
 
-### 8. Run the container
+### 8. Run the container and build the ROS2 packages
 
 ```shell
 sh start_sas_robot_driver_unitree_b1z1.sh
 ```
 
-### 9. Build and commit
-
 ```shell
 buildros2
 ```
+
+### 9. Commit the modifications
 
 On another terminal, 
 ```shell
@@ -76,7 +76,7 @@ ssh unitree@192.168.123.220
 ```
 Commit the changes
 ```shell
-docker commit sas_robot_driver_unitree_b1z1 sas_robot_driver_unitree_b1z1:compiled
+docker commit sas_robot_driver_unitree_b1z1 sas_robot_driver_unitree_b1z1:latest
 ```
 
 By typing docker images, you can check the names of the images
