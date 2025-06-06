@@ -34,3 +34,14 @@ sh build_sas_rd_unitree_b1z1_docker.sh 77
 scp -r sas_robot_driver_unitree_b1z1.tar.gz unitree@192.168.123.220:/home/unitree/
 ```
 
+### 5. Enter the B1 computer
+
+```shell
+ssh unitree@192.168.123.220
+```
+### 6. Set the Docker image
+
+```shell
+docker load --input sas_robot_driver_unitree_b1z1.tar.gz.tar
+```
+
