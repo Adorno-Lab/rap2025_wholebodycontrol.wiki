@@ -41,7 +41,18 @@ ssh unitree@192.168.123.220
 ```
 ### 6. Set the Docker image
 
+Load the Docker image
 ```shell
 docker load --input sas_robot_driver_unitree_b1z1.tar.gz
 ```
 
+### 7. Create an ALIAS to start the Docker container
+
+```
+touch start_sas_robot_driver_unitree_b1z1.sh
+```
+
+```
+#!/bin/bash
+docker run -it --name="sas_robot_driver_unitree_b1z1" --rm --privileged --network=host sas_robot_driver_unitree_b1z1 /bin/bash
+```
