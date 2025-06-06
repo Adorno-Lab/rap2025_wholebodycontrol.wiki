@@ -1,3 +1,8 @@
+### Prerequisites
+
+* Docker with sudo permissions on both computers (the desktop computer and the B1 onboard computer, the one with the `IP=192.168.123.220`).
+* The desktop computer must be connected to the B1 WiFi network (unitree-b1-5g-xx)
+
 
 ### 1. Clone this repository
 
