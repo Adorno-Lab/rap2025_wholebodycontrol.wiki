@@ -4,7 +4,7 @@
 * The desktop computer must be connected to the B1 WiFi network (unitree-b1-5g-xx)
 
 
-### Get the Docker Image
+### Get the Docker Image on your Desktop Computer
 
 ```shell
 docker pull juanjqo/ubuntu_24_dqrobotics:latest
