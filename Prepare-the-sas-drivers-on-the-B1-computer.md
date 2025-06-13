@@ -10,10 +10,6 @@
 docker pull juanjqo/ubuntu_24_dqrobotics:latest
 ```
 
-> [!IMPORTANT]
-> Set the ROS_DOMAIN_ID environment variable according to your settings. By default is ROS_DOMAIN_ID=1
-
-
 ### Save the Docker image
 
 ```shell
@@ -65,6 +61,10 @@ sh start_sas_robot_driver_unitree_b1z1.sh
 ```
 
 ### Launch the drivers
+
+> [!IMPORTANT]
+> Set the ROS_DOMAIN_ID environment variable according to your settings. By default is ROS_DOMAIN_ID=1
+
 
 ```shell
 launch_ROS2_drivers
