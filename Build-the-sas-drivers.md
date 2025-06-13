@@ -4,49 +4,49 @@
 * The desktop computer must be connected to the B1 WiFi network (unitree-b1-5g-xx)
 
 
-### 1. Clone this repository
+### Get the Docker Image
 
 ```shell
-cd ~/Downloads
-git clone https://github.com/Adorno-Lab/rap2025_wholebodycontrol
-cd rap2025_wholebodycontrol
+docker pull juanjqo/ubuntu_24_dqrobotics:latest
 ```
-
-### 2. Build the Docker image
 
 > [!IMPORTANT]
-> The argument of the following command sets the ROS_DOMAIN_ID
+> Set the ROS_DOMAIN_ID environment variable according to your settings. By default is ROS_DOMAIN_ID=1
 
 
-```shell
-sh build_sas_rd_unitree_b1z1_docker.sh 77
-```
-
-### 3. Save the Docker image
+### Save the Docker image
 
 ```shell
- docker save -o sas_robot_driver_unitree_b1z1.tar.gz sas_robot_driver_unitree_b1z1:latest
+ docker save -o sas_robot_driver_unitree_b1z1.tar.gz juanjqo/sas_robot_driver_unitree_b1z1:latest
 ```
 
-### 4. Send the image to the B1 onboard computer
+### Send the image to the B1 onboard computer
 
 ```shell
 scp -r sas_robot_driver_unitree_b1z1.tar.gz unitree@192.168.123.220:/home/unitree/
 ```
 
-### 5. Enter the B1 computer
+### Enter the B1 computer
 
 ```shell
 ssh unitree@192.168.123.220
 ```
-### 6. Set the Docker image
+### Set the Docker image
 
 Load the Docker image
 ```shell
 docker load --input sas_robot_driver_unitree_b1z1.tar.gz
 ```
 
-### 7. Create a script to start the Docker container
+By typing docker images, you can check the names of the images
+
+```shell
+unitree@unitree:~$ docker images
+REPOSITORY                      TAG                         IMAGE ID       CREATED         SIZE
+sas_robot_driver_unitree_b1z1   latest                      1f1b308b4822   4 seconds ago   4.91GB
+```
+
+### Create a script to start the Docker container
 
 ```
 touch start_sas_robot_driver_unitree_b1z1.sh
@@ -58,42 +58,19 @@ Put the following lines in the `start_sas_robot_driver_unitree_b1z1.sh` file. To
 docker run -it --name="sas_robot_driver_unitree_b1z1" --rm --privileged --network=host sas_robot_driver_unitree_b1z1 /bin/bash
 ```
 
-### 8. Run the container and build the ROS2 packages
+### Run the container 
 
 ```shell
 sh start_sas_robot_driver_unitree_b1z1.sh
 ```
 
-```shell
-buildros2
-```
-
-### 9. Commit the modifications
-
-On another terminal, 
-```shell
-ssh unitree@192.168.123.220
-```
-Commit the changes
-```shell
-docker commit sas_robot_driver_unitree_b1z1 sas_robot_driver_unitree_b1z1:latest
-```
-
-By typing docker images, you can check the names of the images
-
-```shell
-unitree@unitree:~$ docker images
-REPOSITORY                      TAG                         IMAGE ID       CREATED         SIZE
-sas_robot_driver_unitree_b1z1   latest                      1f1b308b4822   4 seconds ago   4.91GB
-```
-
-### 10. Launch the drivers
+### Launch the drivers
 
 ```shell
 launch_ROS2_drivers
 ```
 
-### 11. Check the ROS2 topics in your desktop computer
+### 11. Check the ROS2 topics on your desktop computer
 
 ```shell
 clerice@clerice:~$ ros2 topic list
