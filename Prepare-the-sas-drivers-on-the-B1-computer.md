@@ -7,7 +7,7 @@
 ### Get the Docker Image on your Desktop Computer
 
 ```shell
-docker pull juanjqo/ubuntu_24_dqrobotics:latest
+docker pull juanjqo/sas_robot_driver_unitree_b1z1
 ```
 
 ### Save the Docker image
