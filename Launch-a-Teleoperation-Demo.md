@@ -9,5 +9,5 @@ Prerequisites:
 ```shell
 cd ~/git/rap2025_wholebodycontrol/docker/demo_b1z1/
 xhost +local:root
-docker compose up
+docker compose up --build
 ```
